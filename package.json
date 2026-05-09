@@ -1,0 +1,8 @@
+{
+  "name": "kingsley-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio landing page for Kingsley Chigbogu",
+  "scripts": {
+    "build": "echo 'No build needed'"
+  }
+}
